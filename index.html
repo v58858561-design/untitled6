@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACADEMY | Модальное окно</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-overlay"></div>
+<div class="modal-overlay">
+    <div class="modal">
+        <div class="modal-header">
+            <div class="modal-icon">
+                <i class="fa-solid fa-gem"></i>
+            </div>
+            <div class="modal-title">
+                <h2>ACADEMY</h2>
+                <p>Вход в профиль</p>
+            </div>
+            <div class="close-btn">
+                <i class="fa-solid fa-times"></i>
+            </div>
+        </div>
+
+        <!-- Тело модального окна -->
+        <div class="modal-body">
+            <!-- Поле ввода как в вашем примере -->
+            <div class="input-wrapper">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="text" placeholder="Имя пользователя или email" value="">
+            </div>
+
+            <div class="input-wrapper">
+                <i class="fa-solid fa-shield-halved"></i>
+                <input type="password" placeholder="Пароль" value="">
+            </div>
+            <div class="flex-row">
+                <label class="check-container">
+                    <input type="checkbox" checked>
+                    <span class="checkmark"></span>
+                    Запомнить меня
+                </label>
+                <a href="#" class="link">Забыли пароль?</a>
+            </div>
+            <div class="input-wrapper">
+                <i class="fa-solid fa-pen"></i>
+                <textarea placeholder="Сообщение (опционально)"></textarea>
+            </div>
+
+            <div class="select-wrapper">
+                <i class="fa-solid fa-globe"></i>
+                <select>
+                    <option>Выберите роль</option>
+                    <option>Студент академии</option>
+                    <option>Преподаватель академии</option>
+                    <option>Администратор системы</option>
+                </select>
+            </div>
+
+
+            <div class="divider">
+                <span class="divider-line"></span>
+                <span>или</span>
+                <span class="divider-line"></span>
+            </div>
+
+            <div class="modal-actions">
+                <button class="btn btn-secondary">Отмена</button>
+                <button class="btn btn-primary">Войти</button>
+            </div>
+        </div>
+
+
+        <div class="modal-footer">
+            Нет аккаунта? <a href="#">Зарегистрироваться</a>
+        </div>
+    </div>
+</div>
+</body>
+</html>
